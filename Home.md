@@ -20,4 +20,8 @@ Ellipses (words originally omitted, added for analysis): 9564
 Words with missing or undefined annotations: 276
 
 
-### Statistics on individual relations
+## Statistics on individual relations
+
+
+Specifies which part of speech takes on a specific relation (syntactic layer)
+Here, for AuxZ, emphasizing particle
