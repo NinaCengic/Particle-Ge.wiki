@@ -43,9 +43,7 @@ let $lemma := ("γάρ", "γε")  to let $lemma := ("γε")
 
 Script name: analyzeSpecificLemmaRelation.xq
 
-Relation | Count
-
----- | ----
+__Relation | Count__
 
 ADV | 1
 
