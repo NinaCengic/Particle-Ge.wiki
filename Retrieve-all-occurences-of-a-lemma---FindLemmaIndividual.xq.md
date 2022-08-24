@@ -4,3 +4,5 @@ Modified by Nina Čengić in line 2 from
 
 let $lemma1 := "‘Θεμιστοκλῆς" to let $lemma1 := "γε"
 
+Script retrieves all occurrences of an individual lemma with names of documents in which it occurs.
+
