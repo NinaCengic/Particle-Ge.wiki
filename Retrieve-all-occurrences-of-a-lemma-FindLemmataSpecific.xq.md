@@ -1,5 +1,7 @@
 
-# Statistics on Vanessa Gorman's Greek treebank collection: lemma γε, 2022-08-24+02:00
+# Statistics on Vanessa Gorman's Greek treebank collection: lemma γε
+**2022-08-24+02:00**
+
 Script name: FindLemmataSpecific.xq
 
 <word xmlns:saxon="http://saxon.sf.net/" id="15" form="γε" lemma="γε" postag="d--------" relation="AuxZ" head="17"/>
