@@ -25,3 +25,7 @@ Words with missing or undefined annotations: 276
 
 Specifies which part of speech takes on a specific relation (syntactic layer)
 Here, for AuxZ, emphasizing particle
+
+Script by Neven Jovanović with modification by Nina Čengić
+
+[FindPOStag.xq](https://github.com/NinaCengic/Particle-Ge/wiki/XQuery-for-individual-relations-of-AuxZ)
