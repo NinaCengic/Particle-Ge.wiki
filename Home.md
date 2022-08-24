@@ -1,0 +1,23 @@
+Explore Gorman treebanks with Xquery for frequency and function of particle γε
+
+## Statistics on Gorman treebank collection  
+[GrcTBStatsGeneral.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/GrcTBStatsGeneral.xq) - Neven Jovanović
+
+Statistics on Vanessa Gorman's Greek treebank collection, 
+
+2022-08-24+02:00
+
+Texts (documents): 166
+
+Sentences: 29547
+
+Words: 692547
+
+Words excluding punctuation marks: 632926
+
+Ellipses (words originally omitted, added for analysis): 9564
+
+Words with missing or undefined annotations: 276
+
+
+### Statistics on individual relations
