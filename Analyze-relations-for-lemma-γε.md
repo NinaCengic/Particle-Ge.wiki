@@ -7,7 +7,7 @@ Modified by Nina Čengić in line 15 from
 let $lemma := ("γάρ", "γε")  to let $lemma := ("γε")
 
 
-## Statistics on Vanessa Gorman's Greek treebank collection: relations of lemma γε 
+### Statistics on Vanessa Gorman's Greek treebank collection: relations of lemma γε 
 **2022-08-24+02:00**
 
 Script name: analyzeSpecificLemmaRelation.xq
@@ -37,7 +37,7 @@ Modified by Nina Čengić in line 16 from
 let $lemma := ("γάρ", "γε")  to let $lemma := ("γε")
 
  
-## Analysis of Vanessa Gorman's Greek treebank collection: relations of the lemma γε with less than 100 occurrences, 2022-08-24+02:00
+### Analysis of Vanessa Gorman's Greek treebank collection: relations of the lemma γε with less than 100 occurrences, 2022-08-24+02:00
 Script name: analyzeSpecificLemmaRelationIndex.xq
 Relation | Count | Documents
 ---- | ---- | ---- 
