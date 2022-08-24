@@ -1,3 +1,5 @@
+
+[24_08_2022_N_Čengić_FindLemmataSpecific.xq.docx](https://github.com/NinaCengic/Particle-Ge/files/9418708/24_08_2022_N_Cengic_FindLemmataSpecific.xq.docx)
 # Statistics on Vanessa Gorman's Greek treebank collection: lemma γε, 2022-08-24+02:00
 Script name: FindLemmataSpecific.xq
 
