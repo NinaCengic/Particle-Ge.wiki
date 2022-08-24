@@ -1,5 +1,4 @@
 
-[24_08_2022_N_Čengić_FindLemmataSpecific.xq.docx](https://github.com/NinaCengic/Particle-Ge/files/9418708/24_08_2022_N_Cengic_FindLemmataSpecific.xq.docx)
 # Statistics on Vanessa Gorman's Greek treebank collection: lemma γε, 2022-08-24+02:00
 Script name: FindLemmataSpecific.xq
 
@@ -1098,3 +1097,7 @@ Script name: FindLemmataSpecific.xq
 <word xmlns:saxon="http://saxon.sf.net/" id="17" ref="Leuven|0032-007|1090|17" form="γε" lemma="γε" postag="d--------" relation="AuxZ" head="16"/>
 <word xmlns:saxon="http://saxon.sf.net/" id="3" ref="Leuven|0032-007|1151|2" form="γε" lemma="γε" postag="d--------" relation="AuxZ" head="1"/>
 <word xmlns:saxon="http://saxon.sf.net/" id="3" ref="Leuven|0032-007|1153|2" form="γε" lemma="γε" postag="d--------" relation="AuxZ" head="1"/>
+
+File uploaded with results (42 pages)
+
+[24_08_2022_N_Čengić_FindLemmataSpecific.xq.docx](https://github.com/NinaCengic/Particle-Ge/files/9418708/24_08_2022_N_Cengic_FindLemmataSpecific.xq.docx)
