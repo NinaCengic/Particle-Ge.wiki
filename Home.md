@@ -30,7 +30,9 @@ Script by Neven Jovanović with modification by Nina Čengić
 
 [FindPOStag.xq](https://github.com/NinaCengic/Particle-Ge/wiki/XQuery-for-individual-relations-of-AuxZ)
 
-##
+## Retrieve individual relations of AuxZ 
+FindPOStag.xq
+
 Xquery based on [FindPOStag.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindPOStag.xq) by Neven Jovanović. Modified to look for relations of AuxZ instead of SBJ
 
 line 24 modified from
