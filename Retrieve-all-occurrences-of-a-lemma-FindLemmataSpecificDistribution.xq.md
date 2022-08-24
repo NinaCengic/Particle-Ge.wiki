@@ -9,12 +9,13 @@ Results are ordered by the lemma count to word count ratio, descending.
 Total number of documents in which lemma γε appears: 156
 
 File attached with tables sorted by lemma count to total word ratio, and by number of
-
-occurrences in document (frequency per author/work/document)
+occurrences in document (frequency per author/work/document).
 
 [24_08_2022_N_Čengić_Tables_Occurences_by_document_Ratio_Frequency.docx](https://github.com/NinaCengic/Particle-Ge/files/9419070/24_08_2022_N_Cengic_Tables_Occurences_by_document_Ratio_Frequency.docx)
 
-### Statistics on Vanessa Gorman's Greek treebank collection: lemma γε, 2022-08-24+02:00
+### Statistics on Vanessa Gorman's Greek treebank collection: lemma γε
+**2022-08-24+02:00**
+
 Script name: FindLemmataSpecificDistribution.xq
 
 Greek-Dependency-Trees-master/xml versions/xen symp 3-4.xml | 30 | 0.622
