@@ -1,4 +1,4 @@
-[FindLemmaIndividual.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmaIndividual.xq) - Neven Jovanović
+[FindLemmaIndividual.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmaIndividual.xq) - **Neven Jovanović**
 
 Modified by Nina Čengić in line 2 from 
 
