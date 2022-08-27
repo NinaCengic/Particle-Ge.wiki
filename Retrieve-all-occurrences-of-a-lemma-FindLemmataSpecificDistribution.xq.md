@@ -1,4 +1,4 @@
-[FindLemmataSpecificDistribution.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmataSpecificDistribution.xq) - Neven Jovanović
+[FindLemmataSpecificDistribution.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/FindLemmataSpecificDistribution.xq) - **Neven Jovanović**
 
 Retrieve occurrences of the lemma by document with counts and with the ratio of this count to the total word count (count of lemma occurrences/total count of words), rounded to three decimal places.
 /Specific distribution of all relations of lemma γε/
@@ -16,7 +16,7 @@ occurrences in document (frequency per author/work/document).
 ### Statistics on Vanessa Gorman's Greek treebank collection: lemma γε
 **2022-08-24+02:00**
 
-Script name: FindLemmataSpecificDistribution.xq
+Script name: FindLemmataSpecificDistribution.xq - **Neven Jovanović**
 
 Greek-Dependency-Trees-master/xml versions/xen symp 3-4.xml | 30 | 0.622
 
