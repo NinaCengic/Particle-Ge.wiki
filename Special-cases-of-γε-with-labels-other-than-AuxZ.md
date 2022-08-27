@@ -1,4 +1,5 @@
 By **Neven Jovanović** 
+
 All appearances of γε with labels other than AuxZ, with name of document, annotation details,
 and text.
 Results are ready for interpretation, metadata links them with the Gorman corpus and tree
