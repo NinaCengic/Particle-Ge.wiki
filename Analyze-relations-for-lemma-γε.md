@@ -1,6 +1,6 @@
 ### Analyze relations for lemma γε
 
-[analyzeSpecificLemmaRelation.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/analyzeSpecificLemmaRelation.xq) - Neven Jovanović
+[analyzeSpecificLemmaRelation.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/analyzeSpecificLemmaRelation.xq) - **Neven Jovanović**
 
 Modified by Nina Čengić in line 15 from
 
@@ -30,7 +30,7 @@ AuxZ | 1071
 
 Script name: analyzeSpecificLemmaRelationIndex.xq
 
-[analyzeSpecificLemmaRelationIndex.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/analyzeSpecificLemmaRelationIndex.xq) - Neven Jovanović
+[analyzeSpecificLemmaRelationIndex.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/analyzeSpecificLemmaRelationIndex.xq) - **Neven Jovanović**
 
 Modified by Nina Čengić in line 16 from
 
