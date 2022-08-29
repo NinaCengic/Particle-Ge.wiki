@@ -32,13 +32,26 @@ Script name: analyzeSpecificLemmaRelationIndex.xq
 
 [analyzeSpecificLemmaRelationIndex.xq](https://github.com/nevenjovanovic/explore-treebanks-xquery/blob/master/xq/analyzeSpecificLemmaRelationIndex.xq) - **Neven Jovanović**
 
-Modified by Nina Čengić in line 16 from
+Modified by Nina Čengić in 
 
-let $lemma := ("γάρ", "γε")  to let $lemma := ("γε")
+line 08 from 
+ "# Analysis of Vanessa Gorman's Greek treebank collection: relations of the lemma " || $query || " with less than 100 occurrences, " || fn:current-date()  || "
 
+to  "# Analysis of Vanessa Gorman's Greek treebank collection: relations of the lemma " || $query || " with less than 1000 occurrences, " || fn:current-date()  || "
+
+line 16 from 
+
+let $lemma := ("γάρ", "γε")  
+to let $lemma := ("γε")
+
+line 26 from
+
+return  if ( count($w) < 100 ) then ( $r || " | " || count($w) || " | " || string-join($p, "; ") )  else()
+to
+return  if ( count($w) < 1000 ) then ( $r || " | " || count($w) || " | " || string-join($p, "; ") )  else()
  
 # Analysis of Vanessa Gorman's Greek treebank collection: relations of the lemma γε with less than 1000 occurrences, 2022-08-29+02:00
-Script name: analyzeSpecificLemmaRelationIndex.xq
+Script name: analyzeSpecificLemmaRelationIndex.xq - **Neven Jovanović**
 Relation | Count | Documents
 ---- | ---- | ---- 
 ADV | 1 | Greek-Dependency-Trees-master/xml versions/Antiphon 5 bu2.xml
